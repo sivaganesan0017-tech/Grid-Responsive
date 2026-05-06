@@ -1,0 +1,95 @@
+body{
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* MAIN LAYOUT */
+.MainDiv{
+  display: grid;
+  grid-template-rows: 70px 1fr 50px;
+  height: 100vh;
+  gap: 10px;
+  background-color: lightgray;
+}
+
+/* HEADER */
+.head{
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 0 10px;
+  background-color: lightblue;
+}
+
+/* MAIN SECTION */
+.MainSection{
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-areas: "sidebar content";
+  gap: 10px;
+  padding: 10px;
+}
+
+/* SIDEBAR */
+.slide{
+  grid-area: sidebar;
+  display: grid;
+  grid-auto-rows: max-content;
+  gap: 10px;
+  padding: 10px;
+  background-color: lightgreen;
+}
+
+/* CONTENT */
+.content{
+  grid-area: content;
+  display: grid;
+  grid-template-rows: 50px 1fr;
+  gap: 10px;
+}
+
+/* TOPBAR */
+.Topbar{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 0 10px;
+  background-color: lightcyan;
+}
+
+/* CARDS GRID */
+.Topbars{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  background-color: lightsteelblue;
+}
+
+/* SINGLE CARD */
+.Bars{
+  display: grid;
+  place-items: center;
+  background-color: lightpink;
+  padding: 20px;
+}
+
+/* FOOTER */
+footer{
+  display: grid;
+  place-items: center;
+  background-color: lightsalmon;
+}
+
+/* ========================= */
+/* 📱 MOBILE RESPONSIVE */
+/* ========================= */
+@media (max-width: 767px){
+
+  .MainSection{
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "content"
+      "sidebar";
+  }
+
+}
